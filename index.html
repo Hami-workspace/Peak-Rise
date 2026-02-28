@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Reach your peak potential with our comprehensive fitness guides for weight loss and muscle gain. Premium diet plans and personalized workout schedules.">
+    <title>PeakRise Fitness</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-dumbbell"></i> Peak<span>Rise</span>
+            </a>
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#weight-loss" class="nav-link">Lose Weight</a></li>
+                    <li><a href="#weight-gain" class="nav-link">Gain Muscle</a></li>
+                    <li><a href="#bmi" class="nav-link">BMI Calc</a></li>
+                    <li><a href="#pricing" class="nav-link">Plans</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#pricing" class="btn btn-primary btn-sm">Join Now</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg-elements">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content" data-reveal="left">
+                    <span class="badge">Elevate Your Fitness</span>
+                    <h1 class="hero-title">Transform Your Body, <span>Elevate</span> Your Life</h1>
+                    <p class="hero-subtitle">Whether your goal is to shed pounds or build muscle mass, we provide the
+                        ultimate scientifically-backed workout routines and diet plans.</p>
+                    <div class="hero-buttons">
+                        <a href="#weight-loss" class="btn btn-primary">Start Losing Weight <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#weight-gain" class="btn btn-secondary">Start Gaining Muscle</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3>500k+</h3>
+                            <p>Active Users</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>250+</h3>
+                            <p>Workout Plans</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Diet Recipes</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Adding a generic high-quality fitness placeholder img -->
+                <div class="hero-image" data-reveal="right">
+                    <div class="image-wrapper">
+                        <!-- We will use unsplash source for a good fitness img -->
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Fitness athelete working out" class="main-hero-img">
+
+                        <div class="floating-card card-1">
+                            <i class="fa-solid fa-fire icon"></i>
+                            <div>
+                                <h4>1,200</h4>
+                                <p>Calories Burned</p>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fa-solid fa-heart-pulse icon"></i>
+                            <div>
+                                <h4>145 BPM</h4>
+                                <p>Avg Heart Rate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weight Loss Section -->
+        <section class="section goals-section" id="weight-loss">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="up">
+                    <span class="badge">Shed The Pounds</span>
+                    <h2 class="section-title">Ultimate <span class="text-gradient">Weight Loss</span> Strategy</h2>
+                    <p class="section-subtitle">A holistic approach combining mindful nutrition with targeted
+                        fat-burning exercises.</p>
+                </div>
+
+                <div class="goals-grid">
+                    <div class="goal-content" data-reveal="right">
+                        <h3>Methods & Guidelines</h3>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Caloric Deficit:</strong> Consume
+                                fewer calories than your body burns daily (-500 kcal baseline).</li>
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Macronutrients:</strong> High
+                                protein (preserve muscle), moderate healthy fats, low simple carbs.</li>
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Hydration:</strong> Drink at
+                                least 3-4 liters of water daily to boost metabolism.</li>
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Sleep Recovery:</strong> 7-8
+                                hours minimum for hormonal balance (leptin/ghrelin).</li>
+                        </ul>
+
+                        <div class="daily-routine">
+                            <h4>Recommended Daily Routine</h4>
+                            <div class="routine-cards">
+                                <div class="r-card">
+                                    <i class="fa-solid fa-person-running"></i>
+                                    <h5>Cardio (30 mins)</h5>
+                                    <p>HIIT, Jogging, or Cycling</p>
+                                </div>
+                                <div class="r-card">
+                                    <i class="fa-solid fa-apple-whole"></i>
+                                    <h5>Diet</h5>
+                                    <p>Lean chicken, greens, oats</p>
+                                </div>
+                                <div class="r-card">
+                                    <i class="fa-solid fa-fire"></i>
+                                    <h5>Burn Goal</h5>
+                                    <p>400 - 600 kcal active</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="goal-visual" data-reveal="left">
+                        <div class="video-container">
+                            <!-- Placeholder for an exercise video covering weight loss -->
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=800"
+                                alt="Cardio workout" class="video-placeholder-img">
+                            <div class="play-btn-wrapper">
+                                <button class="play-btn btn-primary"><i class="fa-solid fa-play"></i></button>
+                                <p>Watch Fat Loss Routine</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weight Gain Section -->
+        <section class="section goals-section bg-alt" id="weight-gain">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="up">
+                    <span class="badge">Build Your Physique</span>
+                    <h2 class="section-title">Maximum <span class="text-gradient">Muscle Gain</span> Blueprint</h2>
+                    <p class="section-subtitle">Hypertrophy-focused training combined with a structured caloric surplus.
+                    </p>
+                </div>
+
+                <div class="goals-grid reverse">
+                    <div class="goal-visual" data-reveal="right">
+                        <div class="video-container">
+                            <!-- Placeholder for an exercise video covering weight gain -->
+                            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=80&w=800"
+                                alt="Weightlifting workout" class="video-placeholder-img">
+                            <div class="play-btn-wrapper">
+                                <button class="play-btn btn-primary"><i class="fa-solid fa-play"></i></button>
+                                <p>Watch Hypertrophy Guide</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="goal-content" data-reveal="left">
+                        <h3>Methods & Guidelines</h3>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Caloric Surplus:</strong> Eat
+                                more calories than you burn (+300 to +500 kcal daily).</li>
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Progressive Overload:</strong>
+                                Gradually increase weight, volume, or frequency in your workouts.</li>
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Protein Synthesis:</strong> 1.6g
+                                - 2.2g of protein per kg of body weight daily.</li>
+                            <li><i class="fa-solid fa-check text-success"></i> <strong>Compound Lifts:</strong> Focus on
+                                Squats, Deadlifts, Bench Press, and Pull-ups.</li>
+                        </ul>
+
+                        <div class="daily-routine">
+                            <h4>Recommended Daily Routine</h4>
+                            <div class="routine-cards">
+                                <div class="r-card">
+                                    <i class="fa-solid fa-dumbbell"></i>
+                                    <h5>Strength (45 mins)</h5>
+                                    <p>Heavy compound lifts (4 sets)</p>
+                                </div>
+                                <div class="r-card">
+                                    <i class="fa-solid fa-bowl-food"></i>
+                                    <h5>Diet</h5>
+                                    <p>Beef, rice, eggs, whey</p>
+                                </div>
+                                <div class="r-card">
+                                    <i class="fa-solid fa-arrow-trend-up"></i>
+                                    <h5>Intake Goal</h5>
+                                    <p>2800+ kcal daily</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BMI Section -->
+        <section class="section bmi-section" id="bmi">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="up">
+                    <span class="badge">Know Your Numbers</span>
+                    <h2 class="section-title">Calculate Your <span class="text-gradient">BMI</span></h2>
+                    <p class="section-subtitle">Body Mass Index is a simple calculation using a person's height and
+                        weight.</p>
+                </div>
+
+                <div class="bmi-grid">
+                    <div class="bmi-calculator" data-reveal="right">
+                        <h3>BMI Calculator</h3>
+                        <br>
+                        <form id="bmi-form" class="bmi-form">
+                            <div class="form-group">
+                                <label for="weight">Weight (kg)</label>
+                                <input type="number" id="weight" placeholder="e.g. 70" required min="20" max="300"
+                                    step="0.1">
+                            </div>
+                            <div class="form-group">
+                                <label for="height">Height (cm)</label>
+                                <input type="number" id="height" placeholder="e.g. 175" required min="50" max="250"
+                                    step="0.1">
+                            </div>
+                            <button type="submit" class="btn btn-primary"
+                                style="width: 100%; margin-top: 10px;">Calculate BMI</button>
+                        </form>
+
+                        <div class="bmi-result-card" id="bmi-result-card" style="display: none;">
+                            <h4>Your BMI is: <span id="bmi-score" class="text-gradient">--</span></h4>
+                            <p>Category: <strong id="bmi-category">--</strong></p>
+                            <p class="bmi-message" id="bmi-message">--</p>
+                        </div>
+                    </div>
+
+                    <div class="bmi-chart-wrapper" data-reveal="left">
+                        <h3>BMI Categories Chart</h3>
+                        <div class="bmi-chart">
+                            <div class="chart-row">
+                                <div class="color-box" style="background-color: #3498db;"></div>
+                                <span>Underweight</span>
+                                <strong>&lt; 18.5</strong>
+                            </div>
+                            <div class="chart-row">
+                                <div class="color-box" style="background-color: #2ecc71;"></div>
+                                <span>Normal weight</span>
+                                <strong>18.5 - 24.9</strong>
+                            </div>
+                            <div class="chart-row">
+                                <div class="color-box" style="background-color: #f1c40f;"></div>
+                                <span>Overweight</span>
+                                <strong>25 - 29.9</strong>
+                            </div>
+                            <div class="chart-row">
+                                <div class="color-box" style="background-color: #e67e22;"></div>
+                                <span>Obesity Class I</span>
+                                <strong>30 - 34.9</strong>
+                            </div>
+                            <div class="chart-row">
+                                <div class="color-box" style="background-color: #e74c3c;"></div>
+                                <span>Obesity Class II & III</span>
+                                <strong>&gt; 35</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="section pricing-section bg-alt" id="pricing">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="up">
+                    <span class="badge">Join The Elite</span>
+                    <h2 class="section-title">Choose Your <span class="text-gradient">Journey</span></h2>
+                    <p class="section-subtitle">Unlock your full potential with our tailored fitness plans. No hidden
+                        fees.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Free Plan -->
+                    <div class="pricing-card" data-reveal="up">
+                        <div class="card-header">
+                            <h3>Starter</h3>
+                            <div class="price">
+                                <span>$</span>0<span>/mo</span>
+                            </div>
+                            <p>Perfect to test the waters</p>
+                        </div>
+                        <div class="card-body">
+                            <button class="btn btn-secondary w-100 accordion-btn" id="free-plan-btn">View Details <i
+                                    class="fa-solid fa-chevron-down"></i></button>
+                            <div class="accordion-content" id="free-plan-content">
+                                <ul class="plan-features">
+                                    <li><i class="fa-solid fa-check text-success"></i> Basic workout library</li>
+                                    <li><i class="fa-solid fa-check text-success"></i> BMI tracking</li>
+                                    <li><i class="fa-solid fa-check text-success"></i> Community forum access</li>
+                                    <li><i class="fa-solid fa-xmark text-muted"></i> No personalized diet</li>
+                                    <li><i class="fa-solid fa-xmark text-muted"></i> No 1-on-1 coaching</li>
+                                </ul>
+                                <button class="btn btn-primary w-100 mt-3 align-center">Sign Up Free</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Premium Plan -->
+                    <div class="pricing-card popular" data-reveal="up">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="card-header">
+                            <h3>Premium</h3>
+                            <div class="price">
+                                <span>$</span>29<span>/mo</span>
+                            </div>
+                            <p>For serious fitness enthusiasts</p>
+                        </div>
+                        <div class="card-body">
+                            <ul class="plan-features border-top-0">
+                                <li><i class="fa-solid fa-check text-success"></i> Everything in Starter</li>
+                                <li><i class="fa-solid fa-check text-success"></i> 250+ HD Video Workouts</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Dynamic Diet Plans</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Progress Analytics</li>
+                                <li><i class="fa-solid fa-xmark text-muted"></i> No 1-on-1 coaching</li>
+                            </ul>
+                            <button class="btn btn-primary w-100 pay-btn" data-plan="Premium" data-price="29">Get
+                                Premium</button>
+                        </div>
+                    </div>
+
+                    <!-- Pro Plan -->
+                    <div class="pricing-card" data-reveal="up">
+                        <div class="card-header">
+                            <h3>Elite</h3>
+                            <div class="price">
+                                <span>$</span>89<span>/mo</span>
+                            </div>
+                            <p>Ultimate personalized experience</p>
+                        </div>
+                        <div class="card-body">
+                            <ul class="plan-features border-top-0">
+                                <li><i class="fa-solid fa-check text-success"></i> Everything in Premium</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Weekly 1-on-1 coaching call</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Custom macro tracking</li>
+                                <li><i class="fa-solid fa-check text-success"></i> Form correction via video</li>
+                                <li><i class="fa-solid fa-check text-success"></i> 24/7 dedicated support</li>
+                            </ul>
+                            <button class="btn btn-primary w-100 pay-btn" data-plan="Elite" data-price="89">Get
+                                Elite</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Modal -->
+        <div class="modal-overlay" id="payment-modal">
+            <div class="modal-container">
+                <button class="close-modal" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-header">
+                    <h3>Checkout <span class="text-gradient" id="modal-plan-name">Premium</span> Plan</h3>
+                    <p>Complete your subscription</p>
+                </div>
+                <div class="modal-body">
+                    <div class="order-summary">
+                        <div class="summary-row">
+                            <span>Subscription</span>
+                            <strong id="modal-plan-price">$29.00/mo</strong>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total Due Today</span>
+                            <strong class="text-gradient" id="modal-total">$29.00</strong>
+                        </div>
+                    </div>
+
+                    <form class="payment-form"
+                        onsubmit="event.preventDefault(); alert('Payment processed successfully! Welcome to PeakRise.'); document.getElementById('close-modal').click();">
+                        <div class="form-group">
+                            <label>Cardholder Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Card Number</label>
+                            <input type="text" placeholder="0000 0000 0000 0000" pattern="\d{16}"
+                                title="16 digit card number" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group w-50">
+                                <label>Expiry Date</label>
+                                <input type="text" placeholder="MM/YY" pattern="\d\d/\d\d" required>
+                            </div>
+                            <div class="form-group w-50">
+                                <label>CVC</label>
+                                <input type="text" placeholder="123" pattern="\d{3,4}" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Pay Securely <i
+                                class="fa-solid fa-lock"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about" data-reveal="up">
+                        <a href="#" class="logo">
+                            <i class="fa-solid fa-dumbbell"></i> Peak<span>Rise</span>
+                        </a>
+                        <p>Your ultimate destination for transforming your body and elevating your life through fitness
+                            and nutrition.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col" data-reveal="up">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#weight-loss">Weight Loss</a></li>
+                            <li><a href="#weight-gain">Weight Gain</a></li>
+                            <li><a href="#bmi">BMI Calculator</a></li>
+                            <li><a href="#pricing">Plans</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col" data-reveal="up">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col" data-reveal="up">
+                        <h4>Newsletter</h4>
+                        <p class="text-muted">Subscribe to get the latest fitness tips and exclusive offers.</p>
+                        <form class="newsletter-form"
+                            onsubmit="event.preventDefault(); alert('Thanks for subscribing!'); this.reset();">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 PeakRise Fitness. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Custom JS -->
+        <script src="script.js"></script>
+</body>
+
+</html>
